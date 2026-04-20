@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图书馆管理系统</title>
+    <!-- 引入CSS样式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 页面标题 -->
+    <header>
+        <h1>📚 图书馆管理系统</h1>
+    </header>
+
+    <!-- 主内容区 -->
+    <main>
+        <!-- 统计信息 -->
+        <section class="stats">
+            <p>图书总数：3本</p>
+        </section>
+
+        <!-- 图书列表 -->
+        <section class="book-list">
+            <h2>图书列表</h2>
+            
+            <!-- 第1本书 -->
+            <article class="book-card">
+                <h3>Java核心技术</h3>
+                <p><strong>类型：</strong>书籍</p>
+                <p><strong>作者：</strong>Cay Horstmann</p>
+                <p><strong>状态：</strong><span class="status-available">✅ 可借阅</span></p>
+                <button>借阅</button>
+            </article>
+
+            <!-- 第2本书 -->
+            <article class="book-card">
+                <h3>国家地理杂志</h3>
+                <p><strong>类型：</strong>杂志</p>
+                <p><strong>期号：</strong>2024年第1期</p>
+                <p><strong>状态：</strong><span class="status-borrowed">❌ 已借出</span></p>
+                <button disabled>已借出</button>
+            </article>
+
+            <!-- 第3本书 -->
+            <article class="book-card">
+                <h3>Spring Boot实战</h3>
+                <p><strong>类型：</strong>电子书</p>
+                <p><strong>格式：</strong>PDF</p>
+                <p><strong>状态：</strong><span class="status-available">✅ 可借阅</span></p>
+                <button>借阅</button>
+            </article>
+        </section>
+    </main>
+
+    <!-- 页面底部 -->
+    <footer>
+        <p>&copy; 2024 图书馆管理系统</p>
+    </footer>
+
+    <!-- 引入JavaScript脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>
