@@ -3,17 +3,13 @@
 *.iws
 *.iml
 *.ipr
-
 ### Mac OS ###
 .DS_Store
-
 ### Windows ###
 Thumbs.db
 ehthumbs.db
 Desktop.ini
-
 ### VS Code ###
 .vscode/
-
 ### 日志文件 ###
 *.log
